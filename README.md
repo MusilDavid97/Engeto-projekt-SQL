@@ -1,4 +1,4 @@
-# Engeto-projekt-SQL
+# Engeto projekt SQL
 Zdravím, mé jméno je David Musil a tohle je můj SQL projekt pro získání certifikátu pro akademii Engeto. Cílem projektu je porovnat vývoj průměrných mezd a cen vybraných potravin v České republice a odpovědět na pět výzkumných otázek. Doplňkově jsou připravena data o HDP, GINI koeficientu a populaci evropských států.
 
 ## Postup tvorby tabulek
@@ -16,8 +16,8 @@ Zdravím, mé jméno je David Musil a tohle je můj SQL projekt pro získání c
    Odpověď: Mzdy nerostly nepřetržitě. V období 2006–2018 došlo k 25 meziročním poklesům v 16 z 19 odvětví. Celkově ale mzdy rostou.
 
 2. Kolik je možné si koupit litrů mléka a kilogramů chleba za první a poslední srovnatelné období v dostupných datech cen a mezd?
-   Odpověď: V prvním srovnatelném období v dostupných datech cen a mezd (2006) bylo možné si koupit 1 313 kg chleba a 1 466 litrů mléka.
-   V posledním srovnatelném období v dostupných datech cen a mezd (2018) bylo možné si koupit 1 365 kg chleba a 1 670 litrů mléka.
+   Odpověď: - V prvním srovnatelném období v dostupných datech cen a mezd (2006) bylo možné si koupit 1 313 kg chleba a 1 466 litrů mléka.
+            - V posledním srovnatelném období v dostupných datech cen a mezd (2018) bylo možné si koupit 1 365 kg chleba a 1 670 litrů mléka.
 
 3. Která kategorie potravin zdražuje nejpomaleji (je u ní nejnižší percentuální meziroční nárůst)?
    Odpověď: Nejpomaleji zdražuje cukr krystalový (−1,92 %).
