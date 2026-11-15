@@ -1,1 +1,29 @@
 # Engeto-projekt-SQL
+Zdravím, mé jméno je David Musil a tohle je můj SQL projekt pro získání certifikátu pro akademii Engeto. Cílem projektu je porovnat vývoj průměrných mezd a cen vybraných potravin v České republice a odpovědět na pět výzkumných otázek. Doplňkově jsou připravena data o HDP, GINI koeficientu a populaci evropských států.
+
+## Postup tvorby tabulek
+- Nejprve jsem zjistil dostupné období zdrojových dat. Mzdová data obsahují roky 2000–2021 a ceny potravin roky 2006–2018. Pro analýzu jsem proto použil společné období 2006–2018.
+- Dále jsem zjistil jaký value_type_code je pro průměrnou hrubou mzdu (5958) a jaký calculation_code je pro tis.osob (200).
+- Potom jsem vytvořil dva pomocné pohledy: dm_prumerna_mzda - průměrné roční mzdy podle jednotlivých odvětví záznamů s value_type_code 5958 a calculation_code 200
+                                           dm_prumerna_cena - průměrné roční ceny jednotlivých potravin za ČR
+- Tyto pohledy jsem propojil podle roku a vytvořil primární tabulku t_david_musil_project_sql_primary_final.
+- Chybějící hodnoty mezd a cen byly v pomocných pohledech vyřazeny pomocí IS NOT NULL.
+- Dále jsem propojil tabulky countries a economies a vytvořil sekundární tabulku t_david_musil_project_sql_secondary_final, která obsahuje HDP, GINI koeficient a populaci evropských států mezi roky 2006 a 2018.
+- Chybějící hodnoty jsem ponechal jako NULL, aby nedošlo ke zkreslení výsledků.
+
+## Výzkumné otázky:
+1. Rostou v průběhu let mzdy ve všech odvětvích, nebo v některých klesají?
+   Odpověď: Mzdy nerostly nepřetržitě. V období 2006–2018 došlo k 25 meziročním poklesům v 16 z 19 odvětví. Celkově ale mzdy rostou.
+
+2. Kolik je možné si koupit litrů mléka a kilogramů chleba za první a poslední srovnatelné období v dostupných datech cen a mezd?
+   Odpověď: V prvním srovnatelném období v dostupných datech cen a mezd (2006) bylo možné si koupit 1 313 kg chleba a 1 466 litrů mléka.
+   V posledním srovnatelném období v dostupných datech cen a mezd (2018) bylo možné si koupit 1 365 kg chleba a 1 670 litrů mléka.
+
+3. Která kategorie potravin zdražuje nejpomaleji (je u ní nejnižší percentuální meziroční nárůst)?
+   Odpověď: Nejpomaleji zdražuje cukr krystalový (−1,92 %).
+
+4. Existuje rok, ve kterém byl meziroční nárůst cen potravin výrazně vyšší než růst mezd (větší než 10 %)?
+   Odpověď: Neexistuje. Největší rozdíl nastal v roce 2013 a činil 7,57%.
+
+5. Má výška HDP vliv na změny ve mzdách a cenách potravin? Neboli, pokud HDP vzroste výrazněji v jednom roce, projeví se to na cenách potravin či mzdách ve stejném nebo následujícím roce výraznějším růstem?
+   Odpověď: 
