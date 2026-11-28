@@ -17,4 +17,4 @@ FROM (
 ) AS vysledek
 GROUP BY vysledek.nazev_potraviny
 ORDER BY prumerny_rust ASC; 
--- Nejpomaleji zdrazuje Cukr krystalový, cena klesa a prumerny narust je -1.92%
+-- Nejpomaleji zdrazuji banany zlute 0,81%, ale cukr krystalovy zlevnuje s prumernym rustem -1,92%
