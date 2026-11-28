@@ -18,7 +18,7 @@ FROM czechia_price cp;
 SELECT *
 FROM czechia_payroll cp;
 -- value type code 5958 - prumerna hruba mzda
--- calculation code 200 - tis.osob
+-- calculation code 200 - prepocteny pocet na plne uvazky
 
 CREATE OR REPLACE VIEW dm_prumerna_mzda AS
 SELECT
