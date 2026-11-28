@@ -16,6 +16,7 @@ Zdravím, mé jméno je David Musil a tohle je můj SQL projekt pro získání c
    - Pomocí LAG jsem si přidal mzdu předchozí rok a v CASE jsem si určil kde byl Růst, Pokles a které nelze určit
    - Vzal jsem si celý kód, hodil jako vnořený select a v COUNT jsem si vyfiltroval a spočítal kolikrát byl pokles a v druhém COUNT jsem spočítal v kolika odvětvích byl pokles
    - Ještě navíc jsem si zjistil celkový vývoj, porovnal jsem mzdy v každém odvětví v letech 2006 a 2018 a zjistil jestli je tam růst nebo pokles
+   
    Odpověď: Mzdy nerostly nepřetržitě. V období 2006–2018 došlo k 25 meziročním poklesům v 16 z 19 odvětví. Celkově ale mzdy rostou.
 
 2. Kolik je možné si koupit litrů mléka a kilogramů chleba za první a poslední srovnatelné období v dostupných datech cen a mezd?
