@@ -40,7 +40,7 @@ Zdravím, mé jméno je David Musil a tohle je můj SQL projekt pro získání c
    - Vypočítal jsem si průměrnou mzdu napříč všemi odvětvími za každý rok
    - Udělal jsem si další sloupeček se mzdami předchozí rok a vypočítal procentuální nárůst
    - Meziroční růsty jsem od sebe odečetl a zjistil rozdíl
-   - Pomocí CASE jsem si nechal vypsat, jestli byl rozdíl větší jak 10% (Ano/Ne)
+   - Pomocí CASE jsem si nechal vypsat, jestli byl rozdíl větší jak 10 (Ano/Ne)
    
    **Odpověď:** Neexistuje. Největší rozdíl nastal v roce 2013 a činil 7,57 p.b.
 
