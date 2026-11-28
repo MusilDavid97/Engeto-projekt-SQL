@@ -56,7 +56,7 @@ Zdravím, mé jméno je David Musil a tohle je můj SQL projekt pro získání c
    **Odpověď:** Výsledek ukázal že souvislost HDP x mzdy ve stejném roce je středně pozitivní (0,444), HDP x ceny ve stejném roce je též středně pozitivní (0,425), HDP x mzdy v následujícím roce je silnější pozitivní (0,68) a HDP x ceny v dalším roce je téměř žádná (0,053). Když roste HDP, většinou rostou i mzdy, hlavně v následujícím roce. U cen potravin to ale tak jasné není. Nedá se s jistotou říct, že za růst mezd a cen může právě HDP, protože máme data jen za poměrně krátké období 2006–2018.
 
 
-**Chybějící hodnoty:** 
+## Chybějící hodnoty: 
 - V tabulce mezd některé záznamy nemají přiřazené odvětví, ale hodnotu mzdy obsahují.
 - U cen potravin nejsou všechny kategorie dostupné za celé období.
 - V sekundární tabulce chybí 37 hodnot HDP a 124 hodnot GINI koeficientu.
