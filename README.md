@@ -45,7 +45,14 @@ Zdravím, mé jméno je David Musil a tohle je můj SQL projekt pro získání c
    
    **Odpověď:** Neexistuje. Největší rozdíl nastal v roce 2013 a činil 7,57%.
 
-<ins>7. Má výška HDP vliv na změny ve mzdách a cenách potravin? Neboli, pokud HDP vzroste výrazněji v jednom roce, projeví se to na cenách potravin či mzdách ve stejném nebo následujícím roce výraznějším růstem?</ins>
-   - tztzrt
+<ins>5. Má výška HDP vliv na změny ve mzdách a cenách potravin? Neboli, pokud HDP vzroste výrazněji v jednom roce, projeví se to na cenách potravin či mzdách ve stejném nebo následujícím roce výraznějším růstem?</ins>
+   - Tady jsem upřímně neměl tušení jak to udělat, tak jsem hledal a zjistil že nejlepší způsob bude korelace
+   - Dále jsem si zjišťoval co vůbec znamená korelace
+   - Když už jsem to asi +- chápal, tak jsem si zkopíroval SQL na předchozí otázce, protože jsem potřeboval vědět meziroční růst cen a mezd
+   - Ze sekundární tabulky jsem si přejmenoval gpd na HDP...nevěděl jsem, že to je to stejný...
+   - Pomocí LAG jsem zjistil HDP předchozí rok a vypočítal meziroční růst HDP
+   - Použil jsem LEAD na zjištění meziročního růstu cen a mezd následující rok
+   - Vyfiltroval jsem si pouze Česko
+   - Pomocí korelace jsem porovnával meziroční růst cen a mezd a meziroční růst cen a mezd následující rok s meziročním růstem HDP
    
-   **Odpověď:** 
+   **Odpověď:** Když roste HDP, většinou rostou i mzdy, hlavně v následujícím roce. U cen potravin to ale tak jasné není. Nedá se s jistotou říct, že za růst mezd a cen může právě HDP, protože máme data jen za poměrně krátké období 2006–2018.
