@@ -25,7 +25,7 @@ Zdravím, mé jméno je David Musil a tohle je můj SQL projekt pro získání c
    - Průměrnou mzdu jsem vydělil cenou a vynásobil množstvím 
    
    **Odpověď:** - V prvním srovnatelném období v dostupných datech cen a mezd (2006) bylo možné si koupit 1 313 kg chleba a 1 466 litrů mléka.<br>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- V posledním srovnatelném období v dostupných datech cen a mezd (2018) bylo možné si koupit 1 365 kg chleba a 1 670 litrů mléka.
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- V posledním srovnatelném období v dostupných datech cen a mezd (2018) bylo možné si koupit 1 365 kg chleba a 1 670 litrů mléka.
 
 <ins>3. Která kategorie potravin zdražuje nejpomaleji (je u ní nejnižší percentuální meziroční nárůst)?</ins>
 
