@@ -20,9 +20,12 @@ Zdravím, mé jméno je David Musil a tohle je můj SQL projekt pro získání c
    **Odpověď:** Mzdy nerostly nepřetržitě. V období 2006–2018 došlo k 25 meziročním poklesům v 16 z 19 odvětví. Celkově ale mzdy rostou.
 
 <ins>2. Kolik je možné si koupit litrů mléka a kilogramů chleba za první a poslední srovnatelné období v dostupných datech cen a mezd?</ins>
+   - Vyfiltroval jsem si roky 2006 a 2018 a potraviny Chléb konzumní kmínový a Mléko polotučné pasterované
+   - Zjistil jsem si celkovou průměrnou mzdu napříč všemi odvětvími
+   - Průměrnou mzdu jsem vydělil cenou a vynásobil množstvím 
    
    **Odpověď:** - V prvním srovnatelném období v dostupných datech cen a mezd (2006) bylo možné si koupit 1 313 kg chleba a 1 466 litrů mléka.
-            - V posledním srovnatelném období v dostupných datech cen a mezd (2018) bylo možné si koupit 1 365 kg chleba a 1 670 litrů mléka.
+                - V posledním srovnatelném období v dostupných datech cen a mezd (2018) bylo možné si koupit 1 365 kg chleba a 1 670 litrů mléka.
 
 <ins>3. Která kategorie potravin zdražuje nejpomaleji (je u ní nejnižší percentuální meziroční nárůst)?</ins>
 
