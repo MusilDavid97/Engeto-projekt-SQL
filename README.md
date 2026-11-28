@@ -35,11 +35,17 @@ Zdravím, mé jméno je David Musil a tohle je můj SQL projekt pro získání c
    **Odpověď:** Nejpomaleji zdražuje cukr krystalový (−1,92 %).
 
 <ins>4. Existuje rok, ve kterém byl meziroční nárůst cen potravin výrazně vyšší než růst mezd (větší než 10 %)?</ins>
-   - fgfghfh
+   - Vytvořil jsem si sloupeček s cenami přechozí rok pomocí LAG
+   - Dalším nádherným vzorečkem jsem si spočítal procentuální nárůst
+   - Vypočítal jsem si průměrnou mzdu napříč všemi odvětvími za každý rok
+   - Udělal jsem si další sloupeček se mzdami předchozí rok a vypočítal procentuální nárůst
+   - Každý jsem zaokrouhlil na 2 desetinná místa
+   - Meziroční růsty jsem od sebe odečetl a zjistil rozdíl
+   - Pomocí CASE jsem si nechal vypsat, jestli byl rozdíl větší jak 10% (Ano/Ne)
    
    **Odpověď:** Neexistuje. Největší rozdíl nastal v roce 2013 a činil 7,57%.
 
 <ins>7. Má výška HDP vliv na změny ve mzdách a cenách potravin? Neboli, pokud HDP vzroste výrazněji v jednom roce, projeví se to na cenách potravin či mzdách ve stejném nebo následujícím roce výraznějším růstem?</ins>
-   - 
+   - tztzrt
    
    **Odpověď:** 
