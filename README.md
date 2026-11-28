@@ -35,7 +35,7 @@ Zdravím, mé jméno je David Musil a tohle je můj SQL projekt pro získání c
    **Odpověď:** Nejpomaleji zdražuje cukr krystalový (−1,92 %).
 
 <ins>4. Existuje rok, ve kterém byl meziroční nárůst cen potravin výrazně vyšší než růst mezd (větší než 10 %)?</ins>
-   - 
+   - fgfghfh
    
    **Odpověď:** Neexistuje. Největší rozdíl nastal v roce 2013 a činil 7,57%.
 
