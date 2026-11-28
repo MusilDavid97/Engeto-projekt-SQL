@@ -7,7 +7,6 @@ Zdravím, mé jméno je David Musil a tohle je můj SQL projekt pro získání c
 - Potom jsem vytvořil dva pomocné pohledy: - dm_prumerna_mzda - průměrné roční mzdy podle jednotlivých odvětví záznamů s value_type_code 5958 a calculation_code 200<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- dm_prumerna_cena - průměrné roční ceny jednotlivých potravin za ČR
 - Tyto pohledy jsem propojil podle roku a vytvořil primární tabulku t_david_musil_project_sql_primary_final
-- Chybějící hodnoty mezd a cen byly v pomocných pohledech vyřazeny pomocí IS NOT NULL
 - Dále jsem propojil tabulky countries a economies a vytvořil sekundární tabulku t_david_musil_project_sql_secondary_final, která obsahuje HDP, GINI koeficient a populaci evropských států mezi roky 2006 a 2018
 - Chybějící hodnoty jsem ponechal jako NULL, aby nedošlo ke zkreslení výsledků
 
