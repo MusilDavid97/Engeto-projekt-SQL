@@ -42,7 +42,7 @@ Zdravím, mé jméno je David Musil a tohle je můj SQL projekt pro získání c
    - Meziroční růsty jsem od sebe odečetl a zjistil rozdíl
    - Pomocí CASE jsem si nechal vypsat, jestli byl rozdíl větší jak 10 (Ano/Ne)
    
-   **Odpověď:** Neexistuje. Největší rozdíl nastal v roce 2013 a činil 7,57 p.b.
+   **Odpověď:** Neexistuje. Největší rozdíl nastal v roce 2013 a činil 7,5 p.b.
 
 <ins>5. Má výška HDP vliv na změny ve mzdách a cenách potravin? Neboli, pokud HDP vzroste výrazněji v jednom roce, projeví se to na cenách potravin či mzdách ve stejném nebo následujícím roce výraznějším růstem?</ins>
    - Zjistil jsem si že nejlepší způsob bude korelace
