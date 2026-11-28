@@ -57,6 +57,6 @@ Zdravím, mé jméno je David Musil a tohle je můj SQL projekt pro získání c
 
 
 ## Chybějící hodnoty: 
-- V tabulce mezd některé záznamy nemají přiřazené odvětví, ale hodnotu mzdy obsahují.
-- U cen potravin nejsou všechny kategorie dostupné za celé období.
-- V sekundární tabulce chybí 37 hodnot HDP a 124 hodnot GINI koeficientu.
+- V tabulce mezd některé záznamy nemají přiřazené odvětví, ale hodnotu mzdy obsahují
+- U cen potravin nejsou všechny kategorie dostupné za celé období
+- V sekundární tabulce chybí 37 hodnot HDP a 124 hodnot GINI koeficientu
