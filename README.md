@@ -15,22 +15,23 @@ Zdravím, mé jméno je David Musil a tohle je můj SQL projekt pro získání c
 <ins>1. Rostou v průběhu let mzdy ve všech odvětvích, nebo v některých klesají?</ins>
    - Pomocí LAG jsem si přidal mzdu předchozí rok a v CASE jsem si určil kde byl Růst, Pokles a které nelze určit
    - Vzal jsem si celý kód, hodil jako vnořený select a v COUNT jsem si vyfiltroval a spočítal kolikrát byl pokles a v druhém COUNT jsem spočítal v kolika odvětvích byl pokles
-   - Ještě navíc jsem si zjistil celkový vývoj, porovnal jsem mzdy v každém odvětví v letech 2006 a 2018 a zjistil jestli je tam růst nebo pokles
+   - Ještě navíc jsem si zjistil celkový vývoj, porovnal jsem mzdy v každém odvětví v letech 2006 a 2018 a zjistil, jestli je tam růst nebo pokles
    
    **Odpověď:** Mzdy nerostly nepřetržitě. V období 2006–2018 došlo k 25 meziročním poklesům v 16 z 19 odvětví. Celkově ale mzdy rostou.
 
-2. Kolik je možné si koupit litrů mléka a kilogramů chleba za první a poslední srovnatelné období v dostupných datech cen a mezd?
-   Odpověď: - V prvním srovnatelném období v dostupných datech cen a mezd (2006) bylo možné si koupit 1 313 kg chleba a 1 466 litrů mléka.
+<ins>2. Kolik je možné si koupit litrů mléka a kilogramů chleba za první a poslední srovnatelné období v dostupných datech cen a mezd?</ins>
+   
+   **Odpověď:** - V prvním srovnatelném období v dostupných datech cen a mezd (2006) bylo možné si koupit 1 313 kg chleba a 1 466 litrů mléka.
             - V posledním srovnatelném období v dostupných datech cen a mezd (2018) bylo možné si koupit 1 365 kg chleba a 1 670 litrů mléka.
 
-3. Která kategorie potravin zdražuje nejpomaleji (je u ní nejnižší percentuální meziroční nárůst)?
+<ins>3. Která kategorie potravin zdražuje nejpomaleji (je u ní nejnižší percentuální meziroční nárůst)?</ins>
 
-   Odpověď: Nejpomaleji zdražuje cukr krystalový (−1,92 %).
+   **Odpověď:** Nejpomaleji zdražuje cukr krystalový (−1,92 %).
 
-5. Existuje rok, ve kterém byl meziroční nárůst cen potravin výrazně vyšší než růst mezd (větší než 10 %)?
+<ins>5. Existuje rok, ve kterém byl meziroční nárůst cen potravin výrazně vyšší než růst mezd (větší než 10 %)?</ins>
 
-   Odpověď: Neexistuje. Největší rozdíl nastal v roce 2013 a činil 7,57%.
+   **Odpověď:** Neexistuje. Největší rozdíl nastal v roce 2013 a činil 7,57%.
 
-7. Má výška HDP vliv na změny ve mzdách a cenách potravin? Neboli, pokud HDP vzroste výrazněji v jednom roce, projeví se to na cenách potravin či mzdách ve stejném nebo následujícím roce výraznějším růstem?
+<ins>7. Má výška HDP vliv na změny ve mzdách a cenách potravin? Neboli, pokud HDP vzroste výrazněji v jednom roce, projeví se to na cenách potravin či mzdách ve stejném nebo následujícím roce výraznějším růstem?</ins>
 
-   Odpověď: 
+   **Odpověď:** 
