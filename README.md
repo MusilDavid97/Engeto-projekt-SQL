@@ -12,7 +12,7 @@ Zdravím, mé jméno je David Musil a tohle je můj SQL projekt pro získání c
 - Chybějící hodnoty jsem ponechal jako NULL, aby nedošlo ke zkreslení výsledků.
 
 ## Výzkumné otázky:
-<u>1. Rostou v průběhu let mzdy ve všech odvětvích, nebo v některých klesají?</u>
+<ins>1. Rostou v průběhu let mzdy ve všech odvětvích, nebo v některých klesají?</ins>
    - Pomocí LAG jsem si přidal mzdu předchozí rok a v CASE jsem si určil kde byl Růst, Pokles a které nelze určit
    - Vzal jsem si celý kód, hodil jako vnořený select a v COUNT jsem si vyfiltroval a spočítal kolikrát byl pokles a v druhém COUNT jsem spočítal v kolika odvětvích byl pokles
    - Ještě navíc jsem si zjistil celkový vývoj, porovnal jsem mzdy v každém odvětví v letech 2006 a 2018 a zjistil jestli je tam růst nebo pokles
