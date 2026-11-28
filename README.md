@@ -29,7 +29,7 @@ Zdravím, mé jméno je David Musil a tohle je můj SQL projekt pro získání c
 
 <ins>3. Která kategorie potravin zdražuje nejpomaleji (je u ní nejnižší percentuální meziroční nárůst)?</ins>
    - Pomocí LAG jsem si vytvořil sloupeček s cenami předchozí rok
-   - Vypočítal jsem si procentuální rozdíl o kolik cena stoupla/klesla nádherným výpočtem na řádku (poté mi došlo, že by to šlo udělat jednodušeji, ale asi by mi ukápla slza, kdybych musel smazat ten skvost)
+   - Vypočítal jsem si procentuální rozdíl o kolik cena stoupla/klesla
    - Zaokrouhlil jsem na 2 desetinné místa a srovnal vzestupně
    
    **Odpověď:** Cukr krystalový zlevňuje, jeho průměrný růst je -1,92%. Nejpomaleji však zdražují Banány žluté (0,81%). 
@@ -39,17 +39,15 @@ Zdravím, mé jméno je David Musil a tohle je můj SQL projekt pro získání c
    - Dalším nádherným vzorečkem jsem si spočítal procentuální nárůst
    - Vypočítal jsem si průměrnou mzdu napříč všemi odvětvími za každý rok
    - Udělal jsem si další sloupeček se mzdami předchozí rok a vypočítal procentuální nárůst
-   - Každý jsem zaokrouhlil na 2 desetinná místa
    - Meziroční růsty jsem od sebe odečetl a zjistil rozdíl
    - Pomocí CASE jsem si nechal vypsat, jestli byl rozdíl větší jak 10% (Ano/Ne)
    
    **Odpověď:** Neexistuje. Největší rozdíl nastal v roce 2013 a činil 7,57 p.b.
 
 <ins>5. Má výška HDP vliv na změny ve mzdách a cenách potravin? Neboli, pokud HDP vzroste výrazněji v jednom roce, projeví se to na cenách potravin či mzdách ve stejném nebo následujícím roce výraznějším růstem?</ins>
-   - Tady jsem upřímně neměl tušení jak to udělat, tak jsem hledal a zjistil že nejlepší způsob bude korelace
-   - Dále jsem si zjišťoval co vůbec znamená korelace
-   - Když už jsem to asi +- chápal, tak jsem si zkopíroval SQL na předchozí otázce, protože jsem potřeboval vědět meziroční růst cen a mezd
-   - Ze sekundární tabulky jsem si přejmenoval gpd na HDP...nevěděl jsem, že to je to stejný...
+   - Zjistil jsem si že nejlepší způsob bude korelace
+   - Zkopíroval jsem SQL na předchozí otázce, protože jsem potřeboval vědět meziroční růst cen a mezd
+   - Ze sekundární tabulky jsem si vytáhl HDP
    - Pomocí LAG jsem zjistil HDP předchozí rok a vypočítal meziroční růst HDP
    - Použil jsem LEAD na zjištění meziročního růstu cen a mezd následující rok
    - Vyfiltroval jsem si pouze Česko
