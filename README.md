@@ -3,7 +3,7 @@ Zdravím, mé jméno je David Musil a tohle je můj SQL projekt pro získání c
 
 ## Postup tvorby tabulek
 - Nejprve jsem zjistil dostupné období zdrojových dat. Mzdová data obsahují roky 2000–2021 a ceny potravin roky 2006–2018. Pro analýzu jsem proto použil společné období 2006–2018
-- Dále jsem zjistil jaký value_type_code je pro průměrnou hrubou mzdu (5958) a jaký calculation_code je pro tis.osob (200)
+- Dále jsem zjistil jaký value_type_code je pro průměrnou hrubou mzdu (5958) a jaký calculation_code je pro přepočtený počet na plné úvazky (200)
 - Potom jsem vytvořil dva pomocné pohledy: - dm_prumerna_mzda - průměrné roční mzdy podle jednotlivých odvětví záznamů s value_type_code 5958 a calculation_code 200<br>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;- dm_prumerna_cena - průměrné roční ceny jednotlivých potravin za ČR
 - Tyto pohledy jsem propojil podle roku a vytvořil primární tabulku t_david_musil_project_sql_primary_final
@@ -32,7 +32,7 @@ Zdravím, mé jméno je David Musil a tohle je můj SQL projekt pro získání c
    - Vypočítal jsem si procentuální rozdíl o kolik cena stoupla/klesla nádherným výpočtem na řádku (poté mi došlo, že by to šlo udělat jednodušeji, ale asi by mi ukápla slza, kdybych musel smazat ten skvost)
    - Zaokrouhlil jsem na 2 desetinné místa a srovnal vzestupně
    
-   **Odpověď:** Nejpomaleji zdražuje cukr krystalový (−1,92 %).
+   **Odpověď:** Cukr krystalový zlevňuje, jeho průměrný růst je -1,92%. Nejpomaleji však zdražují Banány žluté (0,81%). 
 
 <ins>4. Existuje rok, ve kterém byl meziroční nárůst cen potravin výrazně vyšší než růst mezd (větší než 10 %)?</ins>
    - Vytvořil jsem si sloupeček s cenami přechozí rok pomocí LAG
@@ -43,7 +43,7 @@ Zdravím, mé jméno je David Musil a tohle je můj SQL projekt pro získání c
    - Meziroční růsty jsem od sebe odečetl a zjistil rozdíl
    - Pomocí CASE jsem si nechal vypsat, jestli byl rozdíl větší jak 10% (Ano/Ne)
    
-   **Odpověď:** Neexistuje. Největší rozdíl nastal v roce 2013 a činil 7,57%.
+   **Odpověď:** Neexistuje. Největší rozdíl nastal v roce 2013 a činil 7,57 p.b.
 
 <ins>5. Má výška HDP vliv na změny ve mzdách a cenách potravin? Neboli, pokud HDP vzroste výrazněji v jednom roce, projeví se to na cenách potravin či mzdách ve stejném nebo následujícím roce výraznějším růstem?</ins>
    - Tady jsem upřímně neměl tušení jak to udělat, tak jsem hledal a zjistil že nejlepší způsob bude korelace
