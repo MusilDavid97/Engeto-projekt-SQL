@@ -13,6 +13,7 @@ Zdravím, mé jméno je David Musil a tohle je můj SQL projekt pro získání c
 
 ## Výzkumné otázky:
 1. Rostou v průběhu let mzdy ve všech odvětvích, nebo v některých klesají?
+   
    Odpověď: Mzdy nerostly nepřetržitě. V období 2006–2018 došlo k 25 meziročním poklesům v 16 z 19 odvětví. Celkově ale mzdy rostou.
 
 2. Kolik je možné si koupit litrů mléka a kilogramů chleba za první a poslední srovnatelné období v dostupných datech cen a mezd?
