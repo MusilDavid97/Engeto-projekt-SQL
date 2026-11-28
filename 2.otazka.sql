@@ -14,5 +14,5 @@ FROM t_david_musil_project_sql_primary_final ft
 WHERE ft.rok in (2006, 2018) AND ft.nazev_potraviny IN ('Chléb konzumní kmínový', 'Mléko polotučné pasterované')
 GROUP BY ft.rok, ft.nazev_potraviny, ft.prumerna_cena, ft.mnozstvi, ft.jednotka 
 ORDER BY ft.rok, ft.nazev_potraviny; 
--- V roce 2006 lze koupit 1307.65kg chleba a 1460.29l mleka
--- V roce 2018 lze koupit 1363.09kg chleba a 1667.02l mleka
+-- V roce 2006 lze koupit 1308 kg chleba a 1460 l mleka
+-- V roce 2018 lze koupit 1363 kg chleba a 1667 l mleka
